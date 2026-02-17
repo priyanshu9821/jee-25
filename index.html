@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tag
+  -->
+  <title>Mentors Mantra</title>
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon"
+    href="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2FScreenshot%202024-09-26%20002302.png?alt=media&token=b5e07d75-1f2c-429a-b453-84a9c672d162"
+    type="image/svg+xml">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700;800&family=Poppins:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image"
+    href="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fhero-bg.svg?alt=media&token=b1dcda13-e616-4919-8600-f448bccec2a4">
+  <link rel="preload" as="image"
+    href="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fhero-banner-2.jpg?alt=media&token=7a302be0-b0d4-43c0-bbbb-eae5750f6dd2">
+  <link rel="preload" as="image"
+    href="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fhero-shape-1.svg?alt=media&token=25728eae-e700-4842-ad4b-0e2db18014b6">
+
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo" style="display: flex; flex-direction: row;">
+        <img
+          src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2FScreenshot%202024-09-26%20002302.png?alt=media&token=b5e07d75-1f2c-429a-b453-84a9c672d162"
+          width="90" height="25" alt="logo">
+        <p class="hero-text" style="margin: 2px; font-size: large; padding-top: 7px;">Mentors Mantra</p>
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="wrapper">
+
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="/" class="navbar-link" data-nav-link>Home</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link" data-nav-link>About</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#courses" class="navbar-link" data-nav-link>Our Plans</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="payment.html" class="navbar-link" data-nav-link>Payment Portal</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="contact.html" class="navbar-link" data-nav-link>Contact</a>
+          </li>
+
+        </ul>
+
+      </nav>
+
+      <div class="header-actions">
+        <a href="contact.html" class="btn has-before">
+          <span class="span">Start Free Trial</span>
+
+          <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+        </a>
+
+        <button class="header-action-btn" aria-label="open menu" data-nav-toggler>
+          <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero has-bg-image" id="home" aria-label="home"
+        style="background-image: url('https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fhero-bg.svg?alt=media&token=b1dcda13-e616-4919-8600-f448bccec2a4')">
+        <div class="container">
+
+          <div class="hero-content">
+
+            <h1 class="h1 section-title">
+              Empowering Education. <span class="span">Enroll</span> for a Journey
+            </h1>
+
+            <p class="hero-text">
+              Our mission is to provide learners with the best educational experience.<br>
+              Extensive resources & guides, an active community,<br>
+              24/7 support make it a pleasure to learn with us.
+            </p>
+
+            <a href="#courses" class="btn has-before">
+              <span class="span">Our Plans</span>
+
+              <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+            </a>
+
+          </div>
+
+          <figure class="hero-banner">
+
+            <div class="img-holder one" style="--width: 270; --height: 300;">
+              <img
+                src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fpixlr-image-generator-371b11b8-4790-4569-88fc-7358c726ad1f.png?alt=media&token=4b6e011a-3516-4e71-985b-0bf27709f061"
+                width="270" height="300" alt="hero banner" class="img-cover">
+            </div>
+
+            <div class="img-holder two" style="--width: 240; --height: 370;">
+              <img
+                src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fhero-banner-2.jpg?alt=media&token=7a302be0-b0d4-43c0-bbbb-eae5750f6dd2"
+                width="240" height="370" alt="hero banner" class="img-cover">
+            </div>
+
+
+
+
+
+          </figure>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #CATEGORY
+      -->
+
+      <section class="section category" aria-label="category">
+        <div class="container">
+
+          <p class="section-subtitle">Additional Benefits</p>
+
+          <br>
+
+          <ul class="grid-list" style="justify-content: center ;">
+
+            <li>
+              <div class="category-card" style="--color: 170, 75%, 41%">
+
+                <div class="card-icon">
+                  <img
+                    src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fcategory-1.svg?alt=media&token=bc51e02d-55fd-40ad-b9f5-43df6101c852"
+                    width="40" height="40" loading="lazy" alt="Online Degree Programs" class="img">
+                </div>
+
+                <h3 class="h3">
+                  <a href="https://www.infinitest.tech/" class="card-title">Generate Unlimited
+                    Tests for Free (Limited Time Offer)</a>
+                </h3>
+
+                <p class="card-text">
+
+                </p>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="category-card" style="--color: 351, 83%, 61%">
+
+                <div class="card-icon">
+                  <img
+                    src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fcategory-2.svg?alt=media&token=6d9342e5-815c-4045-bccd-49f0c30c1910"
+                    width="40" height="40" loading="lazy" alt="Non-Degree Programs" class="img">
+                </div>
+
+                <h3 class="h3">
+                  <a href="https://infinitest.onrender.com/" class="card-title">Unlimited CBT Based Test Series (Only
+                    for Mentors Mantra Students)</a>
+                </h3>
+
+                <p class="card-text">
+
+                </p>
+
+              </div>
+            </li>
+
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+
+      <section class="section about" id="about" aria-label="about">
+        <div class="container">
+
+          <figure class="about-banner">
+
+            <div class="img-holder" style="--width: 520; --height: 370;">
+              <img
+                src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fpixlr-image-generator-47275323-1ef6-4cf4-a2e5-2860f700eef1.png?alt=media&token=d809f6f5-20ba-4330-a7b9-9eb57700a462"
+                width="520" height="370" loading="lazy" alt="about banner" class="img-cover">
+            </div>
+
+          </figure>
+
+          <div class="about-content">
+
+            <p class="section-subtitle">About Us</p>
+
+            <h2 class="h2 section-title">
+              Over a Year in <span class="span">Mentorships</span> for students support
+            </h2>
+
+            <ul class="about-list">
+
+              <li class="about-item">
+                <ion-icon name="checkmark-done-outline" aria-hidden="true"></ion-icon>
+
+                <span class="span">IITians Mentors</span>
+              </li>
+
+              <li class="about-item">
+                <ion-icon name="checkmark-done-outline" aria-hidden="true"></ion-icon>
+
+                <span class="span">Calling Support</span>
+              </li>
+
+              <li class="about-item">
+                <ion-icon name="checkmark-done-outline" aria-hidden="true"></ion-icon>
+
+                <span class="span">Complete Access</span>
+              </li>
+
+            </ul>
+
+            <img
+              src="https://firebasestorage.googleapis.com/v0/b/mentorsmantratestportal1.appspot.com/o/mentors%20mantra%2Fassests%2Fabout-shape-4.svg?alt=media&token=e812c99a-ab09-4283-9476-c41fb1c4fae7"
+              width="100" height="100" loading="lazy" alt="" class="shape about-shape-4">
+
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #COURSE
+      -->
+
+      <section class="section course" id="courses" aria-label="course">
+        <div class="container">
+
+          <p class="section-subtitle">Popular Plans</p>
+
+          <h2 class="h2 section-title">Pick A Plan To Get Started</h2>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="course-card">
+
+
+
+
+                <div class="card-content">
+
+                  <span class="badge">JEE</span>
+
+                  <h3 class="h3">
+                    <a href="contact.html" class="card-title">JEE Excel</a>
+
+                  </h3>
+                  <p>
+                    Alternate Day call from mentor (IITIAN)<br>
+                    Access to our all study material<br>
+                    Daily Schedule from mentor<br>
+                    4 customized CBT Based Test series<br>
+                    24/7 support available<br>
+                    Test making bot for free<br>
+                    Special Backlog support<br>
+                    Test analysis with mentor
+                  </p>
+
+
+                  <data class="price" value="29">₹799/month</data>
+
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="course-card">
+
+
+                <div class="card-content">
+
+                  <span class="badge">JEE</span>
+
+                  <h3 class="h3">
+                    <a href="contact.html" class="card-title">JEE Supreme</a>
+                  </h3>
+                  <p>
+
+                    Daily call from mentor (IITIAN)<br>
+                    Access to our all study material<br>
+                    Daily Schedule from mentor<br>
+                    10 customized CBT Based Test series<br>
+                    24/7 support available<br>
+                    Test making bot for free<br>
+                    Special Backlog support<br>
+                    Test analysis with mentor
+
+                  </p>
+
+                  <data class="price" value="49">₹999/month</data>
+
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="course-card">
+
+
+                <div class="card-content">
+
+                  <span class="badge">Test Series</span>
+
+                  <h3 class="h3">
+                    <a href="contact.html" class="card-title">Infinity Test</a>
+                  </h3>
+                  <p>
+
+                    Weekly mentorship call from mentor (IITIAN)<br>
+                    4 customized CBT Based Test series<br>
+                    Access to our all study material<br>
+                    Test making bot for free<br>
+                    <br>
+                    <br>
+                    <br>
+
+                  </p>
+
+                  <data class="price" value="35">₹299/month</data>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+
+        </div>
+      </section>
+
+      <!-- 
+        - #STATE
+      -->
+
+      <section class="section stats" aria-label="stats">
+        <div class="container">
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="stats-card" style="--color: 170, 75%, 41%">
+                <h3 class="card-title">85%</h3>
+
+                <p class="card-text">Student Retention</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="stats-card" style="--color: 351, 83%, 61%">
+                <h3 class="card-title">3+</h3>
+
+                <p class="card-text">Programs Launched</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="stats-card" style="--color: 260, 100%, 67%">
+                <h3 class="card-title">50+</h3>
+
+                <p class="card-text">Mentors</p>
+              </div>
+            </li>
+
+            <li>
+              <div class="stats-card" style="--color: 42, 94%, 55%">
+                <h3 class="card-title">200+</h3>
+
+                <p class="card-text">Enrollment</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+      <!-- 
+    - #FOOTER
+  -->
+
+      <footer class="footer" style="background-image: url('./assets/images/footer-bg.png')">
+
+        <div class="footer-top section">
+          <div class="container grid-list">
+
+            <div class="footer-brand">
+              <p class="footer-brand-text">
+                Contact Info....
+              </p>
+
+              <div class="wrapper">
+                <span class="span">Add:</span>
+
+                <address class="address">247667 GOVIND BHAWAN IITR</address>
+              </div>
+
+              <div class="wrapper">
+                <span class="span">Call:</span>
+
+                <a href="tel:+91 9821040290" class="footer-link">+91 9821040290</a>
+              </div>
+
+              <div class="wrapper">
+                <span class="span">Email:</span>
+
+                <a href="mentorsmantra@gmail.com" class="footer-link">mentorsmantra@gmail.com</a>
+              </div>
+
+            </div>
+
+
+
+            <div class="footer-bottom">
+              <div class="container">
+
+                <p class="copyright">
+                  &copy; 2026 Mentors Mantra. All rights reserved.
+                </p>
+
+              </div>
+            </div>
+
+      </footer>
+
+
+
+
+
+      <!-- 
+    - #BACK TO TOP
+  -->
+
+      <a href="#top" class="back-top-btn" aria-label="back top top" data-back-top-btn>
+        <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+      </a>
+
+
+
+
+
+      <!-- 
+    - custom js link
+  -->
+      <script src="script.js" defer></script>
+
+      <!-- 
+    - ionicon link
+  -->
+      <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+      <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
